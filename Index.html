@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALN Challenge</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:
+        radial-gradient(circle, #490000, #150000 45%, #000 85%);
+    color: #ff2222;
+    font-family: Tahoma, sans-serif;
+    overflow: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 3px,
+        rgba(255,0,0,0.06) 4px
+    );
+    pointer-events: none;
+}
+
+.container {
+    width: 90%;
+    max-width: 700px;
+    text-align: center;
+    padding: 35px 20px;
+    border: 2px solid #8b0000;
+    border-radius: 15px;
+    background: rgba(0,0,0,0.85);
+    box-shadow: 0 0 35px #a00000;
+}
+
+.logo {
+    font-family: Impact, fantasy;
+    font-size: 65px;
+    letter-spacing: 8px;
+    color: #ff0000;
+    text-shadow: 0 0 20px red;
+}
+
+.warning {
+    font-size: clamp(24px, 6vw, 48px);
+    font-weight: 900;
+    line-height: 1.8;
+    color: #ff2020;
+    text-shadow: 2px 2px 5px #850000,
+                 0 0 15px red;
+    animation: flicker 3s infinite;
+}
+
+.message {
+    font-size: clamp(20px, 5vw, 36px);
+    font-weight: bold;
+    line-height: 1.8;
+    color: #ff4444;
+    text-shadow: 0 0 10px red;
+}
+
+.signature {
+    margin-top: 45px;
+    font-family: Tahoma, sans-serif;
+    font-size: 20px;
+    color: white;
+    font-weight: normal;
+    text-shadow: none;
+}
+
+@keyframes flicker {
+    0%, 90%, 100% {
+        opacity: 1;
+    }
+    92%, 96% {
+        opacity: 0.6;
+    }
+    94%, 98% {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 92%;
+        padding: 25px 12px;
+    }
+
+    .logo {
+        font-size: 48px;
+    }
+
+    .signature {
+        font-size: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .warning {
+        animation: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">ALN</div>
+
+    <h1 class="warning">
+        شما در چالش هک نشدن توسط ALN باختید!
+    </h1>
+
+    <p class="message">
+        با حساب‌های خود خداحافظی کنید!
+    </p>
+
+    <div class="signature">
+        از طرف ارسلان 😜
+    </div>
+
+</div>
+
+</body>
+</html>
